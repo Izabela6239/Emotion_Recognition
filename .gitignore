@@ -1,0 +1,37 @@
+# Python cache and local runtime files
+__pycache__/
+*.py[cod]
+*.log
+
+# Streamlit local config/cache
+.streamlit/
+
+# Model weights and exported model artifacts
+*.npz
+*.h5
+*.weights.h5
+*.keras
+*.onnx
+checkpoints/
+models/
+
+# Generated metadata from trained models
+fer2013_metadata.json
+rafdb_metadata.json
+
+# Exported reports / documentation artifacts
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.csv
+*.tex
+*.bib
+augmentations.png
+training_curves.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
